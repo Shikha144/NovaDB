@@ -310,12 +310,6 @@ Contributions, suggestions, and technical discussions are welcome.
 
 ---
 
-## License
-
-No license information has been provided in the current project files. Please add a LICENSE file to specify the terms under which NovaDB can be used and distributed.
-
----
-
 ## Author
 
 **Shikha Sharma**
